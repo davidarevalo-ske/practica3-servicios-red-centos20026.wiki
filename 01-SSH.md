@@ -1,3 +1,5 @@
+
+<img width="975" height="592" alt="FIGURA1" src="https://github.com/user-attachments/assets/dd3f637c-1232-4fd0-af25-39a51f534528" />
 # Servicio SSH (Secure Shell)
 
 | Servicio | Puerto / Protocolo | Regla Firewalld | Aseguramiento SELinux / Sistema |
