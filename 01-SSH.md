@@ -25,10 +25,3 @@ Instalación del paquete `openssh-server`, ajuste del puerto `2222` en `/etc/ssh
 sudo dnf install -y openssh-server
 sudo systemctl enable --now sshd
 sudo systemctl restart sshd
-´´´
-Evidencia de instalación y activación:
-
-03 Aseguramiento Seguridad SELinux/Firewall
-Puerto abierto: 2222/TCP (endurecimiento por cambio de puerto por defecto).
-
-Reglas de Firewalld aplicadas:
